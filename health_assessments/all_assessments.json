@@ -1,0 +1,60 @@
+[
+  {
+    "pole_id": "lightpole_frame7",
+    "pole_class": "lightpole",
+    "overall_condition": "Fair",
+    "overall_score": 6,
+    "structural": {
+      "condition": "Fair",
+      "observations": "No visible cracks or rot, slight lean observed."
+    },
+    "corrosion": {
+      "condition": "Mild",
+      "observations": "Minimal weathering and corrosion present."
+    },
+    "attachments": {
+      "condition": "Good",
+      "observations": "Attachments including wires and cross-arms appear secure."
+    },
+    "transformer": {
+      "present": false,
+      "condition": "N/A",
+      "observations": ""
+    },
+    "vegetation": {
+      "encroachment": "Low",
+      "observations": "Nearby trees with branches slightly close to wires."
+    },
+    "anomalies": "None observed.",
+    "recommended_action": "Monitor"
+  },
+  {
+    "pole_id": "utilitypole_frame4",
+    "pole_class": "utilitypole",
+    "overall_condition": "Fair",
+    "overall_score": 6,
+    "structural": {
+      "condition": "Good",
+      "observations": "No visible cracks or damage. Slight lean observed."
+    },
+    "corrosion": {
+      "condition": "None",
+      "observations": "No rust or corrosion visible."
+    },
+    "attachments": {
+      "condition": "Fair",
+      "observations": "Wires appear secure, but some slight tension. Insulators and cross-arms are intact."
+    },
+    "transformer": {
+      "present": false,
+      "condition": "N/A",
+      "observations": "No transformer present."
+    },
+    "vegetation": {
+      "encroachment": "Low",
+      "observations": "Nearby trees present but not posing an immediate threat."
+    },
+    "anomalies": "None observed.",
+    "recommended_action": "Monitor"
+  }
+]
